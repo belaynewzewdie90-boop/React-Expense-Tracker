@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+/* Custom dark mode variant selector for  useLocalStorage hook setup */
+@variant dark (&:where(.dark, .dark *));
+
+
